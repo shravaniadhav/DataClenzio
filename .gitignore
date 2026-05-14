@@ -1,0 +1,10 @@
+phases.txt
+proper_working_codes.txt
+requirement.txt
+backend/full_cleaning.py
+backend/data_processing_copy.py
+app.py
+venv/
+__pycache__/
+*.pyc
+.streamlit/

@@ -1,0 +1,84 @@
+{
+  "rules": [
+    {
+      "issue": "Grade mismatch (was B)",
+      "suggestion": "C"
+    },
+    {
+      "issue": "Grade mismatch (was C)",
+      "suggestion": "D"
+    },
+    {
+      "issue": "Grade mismatch (was A)",
+      "suggestion": "F"
+    },
+    {
+      "issue": "Grade mismatch (was D)",
+      "suggestion": "F"
+    },
+    {
+      "issue": "Grade mismatch (was C)",
+      "suggestion": "F"
+    },
+    {
+      "issue": "Diagnosis corrected from 'BP' -> 'Hypertension' (conf=0.77)",
+      "suggestion": "Hypertension"
+    },
+    {
+      "issue": "Lab_Result (140.0) out of range (90.0-120.0)",
+      "suggestion": "105.0 mmHg"
+    },
+    {
+      "issue": "Lab_Result (150.0) out of range (97.0-99.0)",
+      "suggestion": "98.0 mmHg"
+    },
+    {
+      "issue": "Diagnosis corrected from 'Normal' -> 'Flu' (conf=0.77)",
+      "suggestion": "Flu"
+    },
+    {
+      "issue": "Diagnosis corrected from 'Asthmaa' -> 'Asthma' (conf=1.00)",
+      "suggestion": "Asthma"
+    },
+    {
+      "issue": "Lab_Result (130.0) out of range (97.0-99.0)",
+      "suggestion": "98.0 mg/dL"
+    },
+    {
+      "issue": "Diagnosis corrected from 'Alrgy' -> 'Allergy' (conf=0.77)",
+      "suggestion": "Allergy"
+    },
+    {
+      "issue": "Lab_Result (110.0) out of range (97.0-99.0)",
+      "suggestion": "98.0 mg/dL"
+    },
+    {
+      "issue": "Diagnosis corrected from 'Migrane' -> 'Migraine' (conf=0.77)",
+      "suggestion": "Migraine"
+    },
+    {
+      "issue": "Lab_Result (150.0) out of range (90.0-120.0)",
+      "suggestion": "105.0 mg/dL"
+    },
+    {
+      "issue": "Diagnosis corrected from 'Aneemia' -> 'Anemia' (conf=1.00)",
+      "suggestion": "Anemia"
+    },
+    {
+      "issue": "Lab_Result (120.0) out of range (12.0-18.0)",
+      "suggestion": "15.0 mg/dL"
+    },
+    {
+      "issue": "Diagnosis corrected from 'Covid' -> 'COVID-19' (conf=0.77)",
+      "suggestion": "COVID-19"
+    },
+    {
+      "issue": "Lab_Result (150.0) out of range (97.0-99.0)",
+      "suggestion": "98.0 mg/dL"
+    },
+    {
+      "issue": "Diagnosis corrected from 'Alrgy' -> 'Allergy' (conf=1.00)",
+      "suggestion": "Allergy"
+    }
+  ]
+}

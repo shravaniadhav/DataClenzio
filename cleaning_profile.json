@@ -1,0 +1,11 @@
+{
+    "fill_missing": {
+        "Marks": 53.333333333333336,
+        "Lab_Result": "120 mg/dL"
+    },
+    "remove_duplicates": true,
+    "handle_outliers": {
+        "Marks": "mean",
+        "Age": "mean"
+    }
+}

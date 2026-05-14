@@ -1,0 +1,17 @@
+Class,Stream,Subjects_Allowed
+1,,Math|English|Science|Art
+2,,Math|English|Science|Music
+3,,Math|English|Science|History
+4,,Math|English|Science|History
+5,,Math|English|Science|Social
+6,,Math|English|Science|Social|Computer
+7,,Math|English|Science|Social|Computer
+8,,Math|English|Science|Social|Computer
+9,,Math|English|Science|Social|Computer|Physics|Chemistry
+10,General,Math|English|Science|Social
+11,Science,Math|Physics|Chemistry|Biology|Computer|English
+11,Commerce,Accounts|Business Studies|Economics|English|Math
+11,Arts,History|Political Science|Geography|English|Sociology
+12,Science,Physics|Math|English|Computer|Chemistry|Biology
+12,Commerce,Accounts|Business Studies|Economics|English|Math
+12,Arts,History|Political Science|Geography|English|Sociology

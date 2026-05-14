@@ -1,0 +1,11 @@
+Patient_ID,Name,Age,Diagnosis,Symptoms,Lab_Result
+P001,John Doe,25,Diabetes,Frequent urination|Fatigue|Blurred vision,120 mg/dL
+P002,Jane Smith,36,BP,Headache|Dizziness|Chest pain,140 mmHg
+P003,Alan Ray,60,Asthma,Shortness of breath|Chest tightness|Cough,150 mmHg
+P004,Lisa Wong,22,Normal,Fever|Body ache|Cough,98F
+P005,Mark Lee,40,Asthmaa,Wheezing|Coughing|Shortness of breath,130 mg/dL
+P006,Lucy Hale,35,Alrgy,Sneezing|Rashes|Itchy eyes,110 mg/dL
+P007,Oscar Wilde,36,Migrane,Headache|Sensitivity to light|Nausea,150 mg/dL
+P008,Paula White,55,Aneemia,Fatigue|Pale skin|Weakness,120 mg/dL
+P009,Steve Jobs,45,Covid,Fever|Loss of taste|Loss of smell,150 mg/dL
+P010,Nina Brown,28,None,Sneezing|Runny nose|Itchy eyes,110 mg/dL

@@ -1,0 +1,14 @@
+Student_ID,Name,Class,Stream,Subjects,Math,English,Science,Social,Grade
+101,Anita,10,General,Math|English|Science|Social,78,85,90,70,B
+102,Rahul,10,General,Math|English,10,95,88,,A
+103,Kiran,11,Science,Physics|Chemistry|Biology|Computer|English,95,91,88,85,C
+104,Meera,11,Commerce,Math|Physics,70,75,80,80,A
+105,Rohan,10,General,Math|Science,50,32,40,55,B
+106,Sara,10,Science,English|Science|History,88,92,80,89,A
+107,Imran,12,Science,Physics|Math|English|Computer,190,45,25,82,E
+108,Pooja,12,Arts,,70,79,65,,C
+109,Duplicate,10,General,Math|English|Science|Social,78,85,90,70,B
+109,Duplicate,10,General,Math|English|Science|Social,78,85,90,70,B
+110,John,9,,Math|English|Science|Social|Drawing,100,100,100,100,A
+111,Fatima,10,General,Math|English|Science|Social,-10,55,60,65,D
+112,Aman,11,Science,Math|Physics|Chemistry|Biology|English,,90,85,88,B

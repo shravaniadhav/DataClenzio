@@ -1,0 +1,23 @@
+[
+  {"Student_ID": 101, "Name": "Alice", "Marks": 85, "Grade": "A", "Attendance": "95%"},
+  {"Student_ID": 102, "Name": "Bob", "Marks": null, "Grade": "B", "Attendance": "88%"},
+  {"Student_ID": 103, "Name": "Charlie", "Marks": 45, "Grade": "C", "Attendance": "60%"},
+  {"Student_ID": 104, "Name": "David", "Marks": 30, "Grade": "A", "Attendance": "70%"},
+  {"Student_ID": 101, "Name": "Alice", "Marks": 85, "Grade": "A", "Attendance": "95%"},
+  {"Student_ID": 105, "Name": "Eve", "Marks": null, "Grade": "B", "Attendance": "90%"},
+  {"Student_ID": 106, "Name": "Frank", "Marks": 75, "Grade": "C", "Attendance": "85%"},
+  {"Student_ID": 107, "Name": "Grace", "Marks": 95, "Grade": "A", "Attendance": "100%"},
+  {"Student_ID": 108, "Name": "Helen", "Marks": 40, "Grade": "C", "Attendance": "50%"},
+  {"Student_ID": 109, "Name": "Ian", "Marks": 65, "Grade": "B", "Attendance": "80%"},
+  {"Student_ID": 110, "Name": "Jack", "Marks": 35, "Grade": "C", "Attendance": "55%"},
+  {"Student_ID": 111, "Name": "Karen", "Marks": 88, "Grade": "A", "Attendance": "92%"},
+  {"Student_ID": 112, "Name": "Liam", "Marks": 48, "Grade": "C", "Attendance": "65%"},
+  {"Student_ID": 113, "Name": "Mia", "Marks": 72, "Grade": "B", "Attendance": "89%"},
+  {"Student_ID": 114, "Name": "Nora", "Marks": 25, "Grade": "D", "Attendance": "40%"},
+  {"Student_ID": 115, "Name": "Oscar", "Marks": 90, "Grade": "A", "Attendance": "98%"},
+  {"Student_ID": 116, "Name": "Paul", "Marks": 60, "Grade": "B", "Attendance": "75%"},
+  {"Student_ID": 117, "Name": "Quinn", "Marks": 55, "Grade": "B", "Attendance": "70%"},
+  {"Student_ID": 118, "Name": "Rachel", "Marks": 30, "Grade": "C", "Attendance": "60%"},
+  {"Student_ID": 119, "Name": "Steve", "Marks": 85, "Grade": "A", "Attendance": "95%"},
+  {"Student_ID": 120, "Name": "Tina", "Marks": 20, "Grade": "D", "Attendance": "35%"}
+]

@@ -1,0 +1,15 @@
+
+Patient_ID,Name,Age,Diagnosis,Description,Symptoms,Medications
+H301,Anil Sharma,5,Flu,"High fever and cough for last 2 days","Fever|Cough|Fatigue","Paracetamol, Cough Syrup"
+H302,Meena Joshi,60,Alzheimer,"Patient shows memory loss and confusion","Memory Loss|Disorientation","Donepezil"
+H303,Rohit Gupta,25,,"Persistent fever with headache and chills","Fever|Headache","Chloroquine"
+H304,Sita Rao,70,Diabetes,"Frequent thirst and fatigue, high sugar levels","Fatigue|Thirst","Metformin"
+H305,Kiran Patil,30,Flu,"Fever, cough, and sneezing for 3 days","Fever|Cough|Sneezing","Paracetamol, Cough Syrup"
+H306,Ananya Singh,80,Parkinson,"Tremors and slow movement over 6 months","Tremors|Slow movement","Levodopa"
+H307,Deepak Mehta,15,Asthma,"Shortness of breath and wheezing during exercise","Cough|Shortness of breath","Salbutamol"
+H308,Neha Kapoor,40,Hypertension,"Headache and dizziness, high blood pressure","Headache|Dizziness","Amlodipine"
+H309,Pradeep Kumar,55,Diabetes,"Extreme thirst and fatigue","Fatigue|Thirst","Metformin"
+H310,Sonal Verma,,Flu,"High fever and fatigue","Fever|Fatigue","Paracetamol"
+H311,Tanya Agarwal,35,,,"",Blood Sugar,120 mg/dL,Completely missing description and symptoms
+H312,Vikram Singh,28,,"Sudden cough and mild fever","Cough|Fever","Paracetamol, Cough Syrup"
+H313,Ritika Desai,45,Alzheimer,"Patient confused, forgets recent events","Memory Loss","Donepezil"
