@@ -60,8 +60,8 @@ st.markdown("""
     color: #555;
     margin-top: 10px;
 }
-
-/* Button  */
+            
+/* BUTTON */
 div.stButton > button {
     background-color: #1f4e79;
     color: white;
@@ -70,13 +70,9 @@ div.stButton > button {
     font-size: 16px;
     font-weight: 600;
     margin-top: 25px;
-}
-/* BUTTON CENTER */
-div.stButton {
-    display: flex;
-    justify-content: center;
-    width: 100%;
-    margin-left: 15px;
+    transition: 0.3s;
+    position: relative;
+    left: 40px;   
 }
 
 div.stButton > button:hover {
@@ -137,6 +133,7 @@ with center:
 # ---------------------------
 # FEATURES SECTION
 # ---------------------------
+
 st.write("")
 st.write("")
 
@@ -145,6 +142,7 @@ c1, c2, c3 = st.columns(3)
 with c1:
     st.markdown("""
     <div class="feature-box">
+        <img src="https://cdn.jsdelivr.net/npm/lucide-static/icons/sparkles.svg" width="42">
         <div class="feature-title">Clean</div>
         <div class="feature-desc">Remove duplicates & fix errors</div>
     </div>
@@ -153,6 +151,7 @@ with c1:
 with c2:
     st.markdown("""
     <div class="feature-box">
+        <img src="https://cdn.jsdelivr.net/npm/lucide-static/icons/bar-chart-3.svg" width="42">
         <div class="feature-title">Analyze</div>
         <div class="feature-desc">Understand patterns instantly</div>
     </div>
@@ -161,11 +160,11 @@ with c2:
 with c3:
     st.markdown("""
     <div class="feature-box">
+        <img src="https://cdn.jsdelivr.net/npm/lucide-static/icons/trending-up.svg" width="42">
         <div class="feature-title">Improve</div>
         <div class="feature-desc">Enhance data quality & accuracy</div>
     </div>
     """, unsafe_allow_html=True)
-
 # ---------------------------
 # QUOTE
 # ---------------------------
